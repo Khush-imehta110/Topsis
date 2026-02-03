@@ -1,0 +1,2 @@
+[console_scripts]
+topsis = topsis_khushi.topsis:main
